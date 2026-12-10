@@ -1,9 +1,9 @@
 ---
 subtitle: "SFT and RL for VLA / WAM"
-date: "2026-10-20"
+date: "2026-12-10"
 ---
 
-# Post-Training for Embodied Foundation Models: SFT and RL
+# Post-training for VLA and WAM
 
 **Supervised Fine-Tuning and Reinforcement Learning for Vision–Language–Action Models and World Action Models**  
 **Objectives, trainable interfaces, implementation boundaries, and deployment · October 2026**

@@ -609,8 +609,8 @@
     },
     {
       "id": "post-training",
-      "title_en": "Post-training",
-      "title_zh": "后训练",
+      "title_en": "Post-training for VLA and WAM",
+      "title_zh": "VLA和WAM的后训练",
       "reviewed_at": "2026-10-20",
       "review_scope_en": "Supplied bilingual notes integrated; PDFs rebuilt with the shared academic cover and typography. Teaching content retained; no independent training, benchmarks or robot validation.",
       "review_scope_zh": "整合用户提供的中英文讲义，PDF 按统一学术首页和字体重新排版。保留教学内容；未独立进行训练、基准或真机验证。",
@@ -686,29 +686,29 @@
       }
     },
     {
-      "id": "robot-agent",
-      "title_en": "Robot Agents",
-      "title_zh": "机器人智能体",
-      "reviewed_at": "2026-10-19",
-      "review_scope_en": "Supplied bilingual Markdown and PDFs integrated; PDFs rebuilt with a shared academic cover and typography; teaching content retained. No independent training, simulation or robot validation.",
-      "review_scope_zh": "整合用户提供的中英文 Markdown 和 PDF，PDF 采用统一学术首页和字体重新排版，教学内容保持不变；未独立进行训练、仿真或真机验证。",
-      "versions_en": "Foundation models and agent harnesses; RAX Explore–Compile–Evaluate; ASPIRE trace repair; RPent toolkits, memory, Flash Mode and the RLinf data flywheel; model-driven robot workflows. No code listings or laboratory exercises.",
-      "versions_zh": "基础模型与 Agent Harness；RAX Explore–Compile–Evaluate；ASPIRE 轨迹修复；RPent 工具集、记忆、Flash Mode 与 RLinf 数据飞轮；模型驱动机器人工作流。不含代码清单或实验练习。",
+      "id": "embodied-ai-agents",
+      "title_en": "Embodied AI Agents",
+      "title_zh": "具身智能 Agent",
+      "reviewed_at": "2026-12-10",
+      "review_scope_en": "Bilingual fifth edition integrated. Formatting and navigation reviewed.",
+      "review_scope_zh": "整合中英文第五版讲义，核对排版和导航。",
+      "versions_en": "General agent engineering and training, embodied agent architecture, robot-use post-training, inference, and deployment.",
+      "versions_zh": "通用 Agent 工程与训练、具身 Agent 架构、机器人使用后训练、推理与部署。",
       "source_refs": [],
       "documents": {
         "zh": {
-          "md": "md/Robot_Agent_Workflow_RPent_ZH.md",
-          "pdf": "pdf/Robot_Agent_Workflow_RPent_ZH.pdf",
-          "site_md": "files/Robot_Agent_Workflow_RPent_ZH.md",
-          "site_pdf": "files/Robot_Agent_Workflow_RPent_ZH.pdf",
-          "content_license": "CC-BY-4.0"
+          "md": "md/Embodied_AI_Agents_ZH.md",
+          "pdf": "pdf/Embodied_AI_Agents_ZH.pdf",
+          "site_md": "files/Embodied_AI_Agents_ZH.md",
+          "site_pdf": "files/Embodied_AI_Agents_ZH.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
         },
         "en": {
-          "md": "md/Robot_Agent_Workflow_RPent_EN.md",
-          "pdf": "pdf/Robot_Agent_Workflow_RPent_EN.pdf",
-          "site_md": "files/Robot_Agent_Workflow_RPent_EN.md",
-          "site_pdf": "files/Robot_Agent_Workflow_RPent_EN.pdf",
-          "content_license": "CC-BY-4.0"
+          "md": "md/Embodied_AI_Agents_EN.md",
+          "pdf": "pdf/Embodied_AI_Agents_EN.pdf",
+          "site_md": "files/Embodied_AI_Agents_EN.md",
+          "site_pdf": "files/Embodied_AI_Agents_EN.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
         }
       }
     }

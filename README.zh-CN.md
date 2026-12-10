@@ -4,7 +4,7 @@
 
 为未来「具身智能基础」课程准备的中英文学习资料，基于我们的项目经验，在 ChatGPT 的协助下生成。
 
-本课程分为 **Part I：理论与算法** 和 **Part II：工程与系统**，共 **20 个主题**。理论部分介绍基础原理、机器人学习算法和具身基础模型；工程部分介绍开发工具、仿真训练、实时推理与机器人系统集成。两部分可并行学习，不要求严格顺序。
+本课程分为 **Part I：理论与算法**、**Part II：工程与系统**和 **Part III：具身智能体**，共 **20 个主题**。Part I 和 Part II 可并行学习，分别覆盖机器人学习与具身模型、仿真训练与系统集成。Part III 从通用 Agent 架构出发，介绍机器人任务执行、后训练与部署。
 
 **推荐路径：** 理论研究 / 机器人工程 / 具身智能全栈。详见 [课程大纲](syllabus/COURSE_MAP_ZH.md) · <a href="https://zengxiong111.github.io/zengxiong.github.io/files/COURSE_MAP_ZH.pdf" target="_blank">PDF</a>。
 
@@ -29,9 +29,9 @@
 | 9 | 流匹配 | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Flow_Matching_CN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Flow_Matching_Step_by_Step_Derivation_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Flow_Matching_CN.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Flow_Matching_Step_by_Step_Derivation_EN.pdf" target="_blank">PDF</a> |
 | 10 | GR00T 与 SONIC | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/System1_System0_GR00T_SONIC_CN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/System1_System0_GR00T_SONIC_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/System1_System0_GR00T_SONIC_CN.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/System1_System0_GR00T_SONIC_EN.pdf" target="_blank">PDF</a> |
 | 11 | 世界动作模型 | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/World_Action_Models_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/World_Action_Models_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/World_Action_Models_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/World_Action_Models_EN.pdf" target="_blank">PDF</a> |
-| 12 | 后训练 | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_EN.pdf" target="_blank">PDF</a> |
+| 12 | VLA和WAM的后训练 | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_EN.pdf" target="_blank">PDF</a> |
 
-### Part II：工程与系统（8 个主题）
+### Part II：工程与系统（7 个主题）
 
 | 编号 | 主题 | 中文 Markdown | 英文 Markdown | 中文 PDF | 英文 PDF |
 |---|---|---|---|---|---|
@@ -42,13 +42,18 @@
 | 17 | 运动控制强化学习 | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Motion_Control_RL_Tutorial_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Motion_Control_RL_Tutorial_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Motion_Control_RL_Tutorial_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Motion_Control_RL_Tutorial_EN.pdf" target="_blank">PDF</a> |
 | 18 | 高效训练与实时推理 | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_EN.pdf" target="_blank">PDF</a> |
 | 19 | 通信与实时系统 | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_EN.pdf" target="_blank">PDF</a> |
-| 20 | 机器人智能体 | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Agent_Workflow_RPent_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Agent_Workflow_RPent_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Agent_Workflow_RPent_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Agent_Workflow_RPent_EN.pdf" target="_blank">PDF</a> |
+
+### Part III：具身智能体（1 个主题）
+
+| 编号 | 主题 | 中文 Markdown | 英文 Markdown | 中文 PDF | 英文 PDF |
+|---|---|---|---|---|---|
+| 20 | 具身智能 Agent | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.pdf" target="_blank">PDF</a> |
 
 ## 如何学习
 
-- **理论研究：** 深度学习基础 → 模仿学习与生成式策略 → 强化学习与基于模型的优化 → VLA/WAM 与后训练；按需补足视觉、动力学与控制。
-- **机器人工程：** Git/ROS 2（按需）→ 相机标定 → 动力学/底层控制 → 仿真与强化学习 → 实时推理/通信 → 机器人智能体。
-- **具身智能全栈：** 交叉学习两部分，以“感知 → 策略 → 控制 → 机器人 → 反馈”连接训练与部署。
+- **理论研究：** 深度学习基础 → 模仿学习与生成式策略 → 强化学习与基于模型的优化 → VLA和WAM的后训练；按需补足视觉、动力学与控制。
+- **机器人工程：** Git/ROS 2（按需）→ 相机标定 → 动力学/底层控制 → 仿真与强化学习 → 实时推理/通信。
+- **具身智能全栈：** 交叉学习理论与工程两部分，以“感知 → 策略 → 控制 → 机器人 → 反馈”连接训练与部署，再用具身智能 Agent 将任务编排接入执行闭环。
 
 详细路线与交叉关系见 [课程大纲](syllabus/COURSE_MAP_ZH.md)。
 

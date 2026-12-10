@@ -1,11 +1,12 @@
 ---
 subtitle: "VLA / WAM 的监督微调与强化学习"
-date: "2026-10-20"
+date: "2026-12-10"
 ---
 
-# 具身基础模型的后训练：SFT 与强化学习
+# VLA和WAM的后训练
 
-**Post-Training for Embodied Foundation Models: SFT and Reinforcement Learning**  
+**Post-training for VLA and WAM**
+
 **VLA 与 World Action Model（WAM）的训练目标、算法接口和部署边界 · 2026 年 10 月**
 
 [课程仓库](https://github.com/zengxiong111/Foundation_of_Embodied_AI) · [WAM-RL 原论文](https://arxiv.org/abs/2606.17906) · [RLinf 文档](https://rlinf.readthedocs.io/en/latest/) · [English](Embodied_Post_Training_EN.md) · [PDF](https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.pdf)

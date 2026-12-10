@@ -2,27 +2,29 @@
 
 [简体中文](COURSE_MAP_ZH.md) | **English** | [PDF](COURSE_MAP_EN.pdf)
 
-The course has two complementary parts that can be studied in parallel: **Theory & Algorithms (12 topics)** and **Engineering & Systems (8 topics)**. Choose a theory research, robotics engineering or full-stack path and use cross-references to fill prerequisites.
+The course has three parts: **Theory & Algorithms (12 topics)**, **Engineering & Systems (7 topics)**, and **Embodied Agents (1 topic)**. The first two parts can be studied in parallel. The third connects general agent principles to robot task execution, post-training, and deployment.
 
 Courses are numbered 1–20 in the current display order, matching the [README](https://github.com/zengxiong111/Foundation_of_Embodied_AI/blob/main/README.md).
 
 ## Contents
 
-- [Two learning tracks](#map-section-01)
+- [Three course parts](#map-section-01)
 - [Embodied AI system map](#map-section-02)
 - [Recommended reading paths and connections](#map-section-03)
 - [Tutorial overview](#map-section-04)
   - [Theory & Algorithms (1–12)](#theory-algorithms)
-  - [Engineering & Systems (13–20)](#engineering-systems)
+  - [Engineering & Systems (13–19)](#engineering-systems)
+  - [Embodied Agents (20)](#embodied-agents)
 
 <a id="map-section-01"></a>
 
-## Two learning tracks
+## Three course parts
 
-- **Part I: Theory & Algorithms (1–12):** foundations, robot learning algorithms, embodied foundation models and post-training.
-- **Part II: Engineering & Systems (13–20):** tools, calibration, simulation training, real-time inference, communication and integration.
+- **Part I: Theory & Algorithms (1–12):** foundations, robot learning algorithms, embodied foundation models and post-training for VLA and WAM.
+- **Part II: Engineering & Systems (13–19):** tools, calibration, simulation training, real-time inference, communication and integration.
+- **Part III: Embodied Agents (20):** general agent architectures, robot task execution, post-training, evaluation, and real-robot deployment.
 
-The collection remains 20 topics, 40 Markdown files and 40 PDFs. Both parts can be studied in parallel; choose a reading path by goal.
+The collection contains 20 topics, 40 Markdown files, and 40 PDFs.
 
 <a id="map-section-02"></a>
 
@@ -44,14 +46,15 @@ flowchart LR
  M["Learned dynamics / BPTT"]
  G --> M
  M --> H
- X["Robot Agent / orchestration"] --> B
+ A --> X["Embodied AI agent / task orchestration"]
+ X --> B
  X --> C
  E --> X
 ```
 
 - **Theory & Algorithms** explains vision, policy learning, models and control.
 - **Engineering & Systems** implements simulation, sensing, compute, communication, deployment and robot feedback loops.
-- **Policy training and real-robot feedback** connect both parts.
+- **Embodied Agents** orchestrates tasks, calls perception and execution interfaces, and uses feedback to decide the next step.
 
 Action adapters and low-level interfaces depend on the robot and action space; VLA/WAM designs need not share a single motion-policy interface.
 
@@ -59,23 +62,23 @@ Action adapters and low-level interfaces depend on the robot and action space; V
 
 ## Recommended reading paths and connections
 
-These optional paths cross both parts; they are not mandatory sequences.
+These optional paths draw from all three parts.
 
 ### Path A: Theory Research
 
-Deep Learning Basics **1** → Imitation Learning **8** → Flow Matching **9** → PPO **5** / SAC **6** → Model-Based RL **7** → GR00T/SONIC **10** → World Action Models **11** → Post-training **12**.
+Deep Learning Basics **1** → Imitation Learning **8** → Flow Matching **9** → PPO **5** / SAC **6** → Model-Based RL **7** → GR00T/SONIC **10** → World Action Models **11** → Post-training for VLA and WAM **12**.
 
 Supplement Vision Foundation Models **2**, Robot Dynamics **3** and Low-Level Control **4** as the research question requires. Full mathematical derivations are advanced reading; practice need not wait until every derivation is complete.
 
 ### Path B: Robotics Engineering
 
-Git **13** / ROS 2 **14** as needed → Camera Calibration **15** → Robot Dynamics **3** / Low-Level Control **4** → Simulation & RL **16** → Motion Control RL **17** → Efficient Training & Inference **18** → Communication & Real-Time Systems **19** → Robot Agents **20**.
+Git **13** / ROS 2 **14** as needed → Camera Calibration **15** → Robot Dynamics **3** / Low-Level Control **4** → Simulation & RL **16** → Motion Control RL **17** → Efficient Training & Inference **18** → Communication & Real-Time Systems **19**.
 
 Focus on training environments, action semantics, actuator parameters, real-time frequencies, latency, synchronization and fault handling. PPO/SAC derivations belong to **5/6**; engineering topics **16/17** focus on tasks, training, evaluation and sim-to-real.
 
 ### Path C: Full-Stack Embodied AI
 
-Combine paths A/B through robot perception/control → simulation and training → imitation learning, RL and foundation models → post-training → real-time deployment and feedback. Connect both parts around the perception–policy–control–robot loop.
+Combine paths A/B through robot perception/control → simulation and training → imitation learning, RL and foundation models → post-training for VLA and WAM → real-time deployment and feedback. Then study Embodied AI Agents **20** to connect the perception–policy–control–robot loop to task orchestration, execution feedback, and system evaluation.
 
 ### Theory–engineering connections
 
@@ -85,8 +88,8 @@ Combine paths A/B through robot perception/control → simulation and training �
 | Robot Dynamics (3) and Low-Level Control (4) | Simulation (16), motion-policy training (17), real-time systems (19) |
 | PPO (5) / SAC (6) / Model-Based RL (7) | Simulation training (16), Motion Control RL (17) |
 | Imitation Learning (8) / Flow Matching (9) | Policy-training workflows (16), efficient inference (18) |
-| GR00T/SONIC (10) / World Action Models (11) | Real-time inference (18), system integration (19, 20) |
-| Post-training (12) | Training/inference (18), real-robot feedback and communication (19) |
+| GR00T/SONIC (10) / World Action Models (11) | Real-time inference (18), system integration (19) |
+| Post-training for VLA and WAM (12) | Training/inference (18), real-robot feedback and communication (19) |
 
 These are knowledge connections, not claims that an engineering course implements every detail of a linked theory course.
 
@@ -142,9 +145,9 @@ These are knowledge connections, not claims that an engineering course implement
 
 [World Action Models](../md/World_Action_Models_EN.md) — Study how future video information supervises robot actions, then compare joint, feature-conditioned and action-only inference. Use DreamZero and Dream-1 to discuss training and cross-embodiment transfer; distinguish Fast-WAM and the two Faster-WAM approaches, and compare VLA/WAM designs through data, robustness, compute, latency and contact-control requirements.
 
-#### 12. Post-training
+#### 12. Post-training for VLA and WAM
 
-[Post-training](../md/Embodied_Post_Training_EN.md) — Compare SFT and RL for pretrained VLA and WAM models. Study six VLA RL routes, WAM-RL with online video SFT and Flow-SDE, then connect actor–critic semantics, RLinf integration and robot deployment limits.
+[Post-training for VLA and WAM](../md/Embodied_Post_Training_EN.md) — Compare SFT and RL for pretrained VLA and WAM models. Study six VLA RL routes, WAM-RL with online video SFT and Flow-SDE, then connect actor–critic semantics, RLinf integration and robot deployment limits.
 
 <a id="engineering-systems"></a>
 
@@ -178,6 +181,10 @@ These are knowledge connections, not claims that an engineering course implement
 
 [Communication & Real-Time Systems](../md/Robot_Communication_Real_Time_Systems_EN.md) — Separate ROS 2/DDS, SDKs and CAN/EtherCAT buses. Explain timestamps, data freshness, latency and jitter, multirate scheduling, asynchronous inference and fault handling in robot feedback loops.
 
-#### 20. Robot Agents
+<a id="embodied-agents"></a>
 
-[Robot Agents](../md/Robot_Agent_Workflow_RPent_EN.md) — Distinguish foundation models, coding agents and agent harnesses. Connect RAX exploration, ASPIRE trace repair and RPent toolkits, memory, Flash Mode and the RLinf data flywheel to reusable robot workflows.
+### Part III: Embodied Agents
+
+#### 20. Embodied AI Agents
+
+[Embodied AI Agents](../md/Embodied_AI_Agents_EN.md) — Start with models, tools, and harnesses, then study trajectories and multi-turn training. Bring perception, planning, robot APIs, and execution feedback together in an embodied agent. The tutorial covers robot-use SFT and online RL, simulation evaluation, inference acceleration, and real-robot deployment.

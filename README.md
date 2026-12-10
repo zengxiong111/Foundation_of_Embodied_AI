@@ -4,7 +4,7 @@
 
 Chinese and English learning materials for a future Foundation of Embodied AI course, based on our project experience and generated with the assistance of ChatGPT.
 
-The course has two complementary parts—**Part I: Theory & Algorithms** and **Part II: Engineering & Systems**—with **20 topics**. Part I covers foundations, robot learning algorithms and embodied foundation models; Part II covers tools, simulation, policy training, real-time inference and robot-system integration. The parts can be studied in parallel, with no strict sequence.
+The course has **20 topics** across **Part I: Theory & Algorithms**, **Part II: Engineering & Systems**, and **Part III: Embodied Agents**. Parts I and II can be studied in parallel and cover robot learning and foundation models, simulation training, and system integration. Part III builds on general agent architectures to cover robot task execution, post-training, and deployment.
 
 **Reading paths:** theory research / robotics engineering / full-stack embodied AI. See the [course map](syllabus/COURSE_MAP_EN.md) · <a href="https://zengxiong111.github.io/zengxiong.github.io/files/COURSE_MAP_EN.pdf" target="_blank">PDF</a>.
 
@@ -29,9 +29,9 @@ The course has two complementary parts—**Part I: Theory & Algorithms** and **P
 | 9 | Flow Matching | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Flow_Matching_CN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Flow_Matching_Step_by_Step_Derivation_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Flow_Matching_CN.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Flow_Matching_Step_by_Step_Derivation_EN.pdf" target="_blank">PDF</a> |
 | 10 | GR00T & SONIC | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/System1_System0_GR00T_SONIC_CN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/System1_System0_GR00T_SONIC_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/System1_System0_GR00T_SONIC_CN.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/System1_System0_GR00T_SONIC_EN.pdf" target="_blank">PDF</a> |
 | 11 | World Action Models | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/World_Action_Models_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/World_Action_Models_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/World_Action_Models_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/World_Action_Models_EN.pdf" target="_blank">PDF</a> |
-| 12 | Post-training | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_EN.pdf" target="_blank">PDF</a> |
+| 12 | Post-training for VLA and WAM | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Post_Training_EN.pdf" target="_blank">PDF</a> |
 
-### Part II: Engineering & Systems (8 topics)
+### Part II: Engineering & Systems (7 topics)
 
 | No. | Topic | Chinese Markdown | English Markdown | Chinese PDF | English PDF |
 |---|---|---|---|---|---|
@@ -42,13 +42,18 @@ The course has two complementary parts—**Part I: Theory & Algorithms** and **P
 | 17 | Motion Control RL | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Motion_Control_RL_Tutorial_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Motion_Control_RL_Tutorial_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Motion_Control_RL_Tutorial_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_Motion_Control_RL_Tutorial_EN.pdf" target="_blank">PDF</a> |
 | 18 | Efficient Training & Inference | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_EN.pdf" target="_blank">PDF</a> |
 | 19 | Communication & Real-Time Systems | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_EN.pdf" target="_blank">PDF</a> |
-| 20 | Robot Agents | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Agent_Workflow_RPent_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Agent_Workflow_RPent_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Agent_Workflow_RPent_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Agent_Workflow_RPent_EN.pdf" target="_blank">PDF</a> |
+
+### Part III: Embodied Agents (1 topic)
+
+| No. | Topic | Chinese Markdown | English Markdown | Chinese PDF | English PDF |
+|---|---|---|---|---|---|
+| 20 | Embodied AI Agents | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.pdf" target="_blank">PDF</a> |
 
 ## How to learn
 
-- **Theory research:** deep learning → imitation and generative policies → RL and model-based optimization → VLA/WAM and post-training; supplement vision, dynamics and control as needed.
-- **Robotics engineering:** Git/ROS 2 as needed → calibration → dynamics/low-level control → simulation and RL → real-time inference/communication → Robot Agents.
-- **Full-stack embodied AI:** study across both parts and connect training to deployment through perception → policy → control → robot → feedback.
+- **Theory research:** deep learning → imitation and generative policies → RL and model-based optimization → post-training for VLA and WAM; supplement vision, dynamics and control as needed.
+- **Robotics engineering:** Git/ROS 2 as needed → calibration → dynamics/low-level control → simulation and RL → real-time inference/communication.
+- **Full-stack embodied AI:** combine theory and engineering to connect training to deployment through perception → policy → control → robot → feedback, then use embodied agents to orchestrate tasks in that loop.
 
 See the [course map](syllabus/COURSE_MAP_EN.md) for detailed paths and connections.
 
