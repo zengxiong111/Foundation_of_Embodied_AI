@@ -65,6 +65,9 @@ date: "2026-12-10"
   - [45. Real2Sim and Sim2Real](#agents-chapter-45)
   - [46. Hardware integration, safety verification and synthesis](#agents-chapter-46)
 - [Source references and further reading](#agents-references)
+  - [General agents and training](#agents-references-general)
+  - [Embodied systems: HexaShell](#agents-references-hexashell)
+  - [Embodied training and deployment: Fast-RUA](#agents-references-fast-rua)
 
 | Item | Details |
 |---|---|
@@ -2005,6 +2008,8 @@ F --> B
 
 ## Source references and further reading
 
+<a id="agents-references-general"></a>
+
 ### General agents and training
 
 - [C1](https://huggingface.co/learn/agents-course/en/unit1/introduction) HF Agents Course: fundamentals.
@@ -2024,6 +2029,8 @@ F --> B
 - [C15](https://huggingface.co/docs/trl/async_grpo_trainer) TRL: async GRPO.
 - [C16](https://huggingface.co/learn/agents-course/unit0/introduction) HF Agents Course: overview.
 
+<a id="agents-references-hexashell"></a>
+
 ### Embodied systems: HexaShell
 
 - [H1](https://github.com/HexaFuture/HexaShell/blob/main/README.md) HexaShell: overview.
@@ -2038,6 +2045,8 @@ F --> B
 - [H10](https://github.com/HexaFuture/HexaShell/tree/main/hexashell/benches/robotwin) HexaShell: RoboTwin.
 - [H11](https://github.com/HexaFuture/HexaShell/tree/main/hexashell/real) HexaShell: real backends.
 - [H12](https://github.com/HexaFuture/HexaShell) HexaShell: project and HexaModel updates.
+
+<a id="agents-references-fast-rua"></a>
 
 ### Embodied training and deployment: Fast-RUA
 

@@ -65,6 +65,9 @@ date: "2026-12-10"
   - [45. Real2Sim 与 Sim2Real](#agents-chapter-45)
   - [46. 真机集成、安全验证与结课总结](#agents-chapter-46)
 - [参考源码与资料](#agents-references)
+  - [通用 Agent 与训练](#agents-references-general)
+  - [具身系统：HexaShell](#agents-references-hexashell)
+  - [具身训练与部署：Fast-RUA](#agents-references-fast-rua)
 
 | 项目 | 说明 |
 |---|---|
@@ -2005,6 +2008,8 @@ F --> B
 
 ## 参考源码与资料
 
+<a id="agents-references-general"></a>
+
 ### 通用 Agent 与训练
 
 - [C1](https://huggingface.co/learn/agents-course/en/unit1/introduction) HF Agents Course：基础.
@@ -2024,6 +2029,8 @@ F --> B
 - [C15](https://huggingface.co/docs/trl/async_grpo_trainer) TRL：Async GRPO.
 - [C16](https://huggingface.co/learn/agents-course/unit0/introduction) HF Agents Course：课程主页.
 
+<a id="agents-references-hexashell"></a>
+
 ### 具身系统：HexaShell
 
 - [H1](https://github.com/HexaFuture/HexaShell/blob/main/README.md) HexaShell：项目总览.
@@ -2038,6 +2045,8 @@ F --> B
 - [H10](https://github.com/HexaFuture/HexaShell/tree/main/hexashell/benches/robotwin) HexaShell：RoboTwin.
 - [H11](https://github.com/HexaFuture/HexaShell/tree/main/hexashell/real) HexaShell：真机后端.
 - [H12](https://github.com/HexaFuture/HexaShell) HexaShell：项目与 HexaModel 更新.
+
+<a id="agents-references-fast-rua"></a>
 
 ### 具身训练与部署：Fast-RUA
 
