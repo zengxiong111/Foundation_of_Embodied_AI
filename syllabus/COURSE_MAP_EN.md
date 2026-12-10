@@ -66,7 +66,7 @@ These optional paths draw from all three parts.
 
 ### Path A: Theory Research
 
-Deep Learning Basics **1** → Imitation Learning **8** → Flow Matching **9** → PPO **5** / SAC **6** → Model-Based RL **7** → GR00T/SONIC **10** → World Action Models **11** → Post-training for VLA and WAM **12**.
+Deep Learning Basics **1** → Imitation Learning and VLA **8** → Flow Matching **9** → PPO **5** / SAC **6** → Model-Based RL **7** → GR00T/SONIC **10** → World Action Models **11** → Post-training for VLA and WAM **12**.
 
 Supplement Vision Foundation Models **2**, Robot Dynamics **3** and Low-Level Control **4** as the research question requires. Full mathematical derivations are advanced reading; practice need not wait until every derivation is complete.
 
@@ -87,7 +87,7 @@ Combine paths A/B through robot perception/control → simulation and training �
 | Vision Foundation Models (2) | Camera Calibration (15), real-time inference (18) |
 | Robot Dynamics (3) and Low-Level Control (4) | Simulation (16), motion-policy training (17), real-time systems (19) |
 | PPO (5) / SAC (6) / Model-Based RL (7) | Simulation training (16), Motion Control RL (17) |
-| Imitation Learning (8) / Flow Matching (9) | Policy-training workflows (16), efficient inference (18) |
+| Imitation Learning and VLA (8) / Flow Matching (9) | Policy-training workflows (16), efficient inference (18) |
 | GR00T/SONIC (10) / World Action Models (11) | Real-time inference (18), system integration (19) |
 | Post-training for VLA and WAM (12) | Training/inference (18), real-robot feedback and communication (19) |
 
@@ -129,9 +129,9 @@ These are knowledge connections, not claims that an engineering course implement
 
 [Model-Based RL](../md/Model_Based_RL_Differentiable_World_Models_EN.md) — Study how learned dynamics support planning, synthetic training data and latent imagination through Dyna, PETS, MBPO and Dreamer. Derive BPTT through the feedback loop, then connect SHAC’s short-horizon critic bootstrap to SuperMimic’s learned surrogate dynamics. Distinguish model-fitting and policy-imagination horizons, and examine contact-gradient reliability and model bias.
 
-#### 8. Imitation Learning
+#### 8. Imitation Learning and VLA
 
-[Imitation Learning](../md/Data_Imitation_Learning_EN.md) — Connect BC/DAgger and human corrections to ACT, Diffusion/Flow action chunks and multimodal VLA policies. Distinguish prediction/execution horizons, prefix continuity and stale conditioning; compare RTC, Training-Time RTC, VLASH/FutureRTC, RDP and RTR as complementary approaches to physical-time execution.
+[Imitation Learning and VLA](../md/Data_Imitation_Learning_EN.md) — Connect BC/DAgger and human corrections to ACT, Diffusion/Flow action chunks and multimodal VLA policies. Distinguish prediction/execution horizons, prefix continuity and stale conditioning; compare RTC, Training-Time RTC, VLASH/FutureRTC, RDP and RTR as complementary approaches to physical-time execution.
 
 #### 9. Flow Matching
 

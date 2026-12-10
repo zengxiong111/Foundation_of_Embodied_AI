@@ -1,17 +1,17 @@
 ---
-title: "机器人模仿学习：从 BC、DAgger 到 VLA 的实时执行"
+title: "模仿学习和VLA"
 subtitle: "监督数据、生成式动作块、多模态策略与实时执行"
 date: "2026-10-30"
 lang: zh-CN
 ---
 
-# 机器人模仿学习：从 BC、DAgger 到 VLA 的实时执行
+# 模仿学习和VLA
 
 [课程首页](https://github.com/zengxiong111/Foundation_of_Embodied_AI) · [English](Data_Imitation_Learning_EN.md) · [PDF](../pdf/Data_Imitation_Learning_ZH.pdf)
 
 | 项目 | 说明 |
 |---|---|
-| 主题 | 模仿学习 |
+| 主题 | 模仿学习和VLA |
 | 修订日期 | 2026-10-30 |
 | 前置知识 | 深度学习基础与入门机器人控制 |
 | 许可 | CC BY-NC-SA 4.0 · Xiong Zeng and contributors |

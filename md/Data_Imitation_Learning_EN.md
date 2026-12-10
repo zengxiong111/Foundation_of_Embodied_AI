@@ -1,17 +1,17 @@
 ---
-title: "Robot Imitation Learning: From BC and DAgger to Real-Time VLA Execution"
+title: "Imitation Learning and VLA"
 subtitle: "Supervision, Generative Action Chunks, Multimodal Policies and Real-Time Execution"
 date: "2026-10-30"
 lang: en-US
 ---
 
-# Robot Imitation Learning: From BC and DAgger to Real-Time VLA Execution
+# Imitation Learning and VLA
 
 [Course home](https://github.com/zengxiong111/Foundation_of_Embodied_AI) · [简体中文](Data_Imitation_Learning_ZH.md) · [PDF](../pdf/Data_Imitation_Learning_EN.pdf)
 
 | Item | Details |
 |---|---|
-| Topic | Imitation Learning |
+| Topic | Imitation Learning and VLA |
 | Revision | 2026-10-30 |
 | Prerequisites | Deep learning foundations and introductory robot control |
 | License | CC BY-NC-SA 4.0 · Xiong Zeng and contributors |

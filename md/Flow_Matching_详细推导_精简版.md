@@ -1041,7 +1041,7 @@ $$
 
 ### 11.1 生成对象是 Action Chunk
 
-本章只从生成模型数学角度研究动作块；示教数据集、Action Chunk 执行长度、时序对齐与重规划规范统一放在[数据采集与模仿学习](Data_Imitation_Learning_ZH.md)。
+本章只从生成模型数学角度研究动作块；示教数据集、Action Chunk 执行长度、时序对齐与重规划规范统一放在[模仿学习和VLA](Data_Imitation_Learning_ZH.md)。
 
 机器人动作模型希望学习：
 
@@ -1113,7 +1113,7 @@ $$
 
 这表示网络学习：在给定观察和任务要求时，如何将高斯噪声变成合理的动作块。
 
-**部署衔接：** Flow Matching 的生成目标与机器人推理时的动作块切换是不同问题。异步执行、前缀 Inpainting、Training-time RTC 以及延迟评估集中见[数据采集与模仿学习的 RTC 小节](Data_Imitation_Learning_ZH.md)。
+**部署衔接：** Flow Matching 的生成目标与机器人推理时的动作块切换是不同问题。异步执行、前缀 Inpainting、Training-time RTC 以及延迟评估集中见[模仿学习和VLA的 RTC 小节](Data_Imitation_Learning_ZH.md)。
 
 <a id="course-section-36"></a>
 

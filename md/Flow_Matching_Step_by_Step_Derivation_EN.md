@@ -1045,7 +1045,7 @@ $$
 
 ### 11.1 The generated object is an action chunk
 
-This chapter treats action chunks as high-dimensional random variables for generative modelling. Demonstration datasets, chunk execution horizons, temporal alignment and replanning belong in [Data and Imitation Learning](Data_Imitation_Learning_EN.md).
+This chapter treats action chunks as high-dimensional random variables for generative modelling. Demonstration datasets, chunk execution horizons, temporal alignment and replanning belong in [Imitation Learning and VLA](Data_Imitation_Learning_EN.md).
 
 
 A robot action model aims to learn
@@ -1118,7 +1118,7 @@ $$
 
 The network therefore learns how to convert Gaussian noise into plausible robot action chunks **given the current observation and task**.
 
-**Deployment connection:** Learning the generative velocity field is separate from handling chunk-handoff latency. See [Real-Time Chunking in Data and Imitation Learning](Data_Imitation_Learning_EN.md) for asynchronous execution, prefix inpainting, training-time conditioning, and timing metrics.
+**Deployment connection:** Learning the generative velocity field is separate from handling chunk-handoff latency. See [Real-Time Chunking in Imitation Learning and VLA](Data_Imitation_Learning_EN.md) for asynchronous execution, prefix inpainting, training-time conditioning, and timing metrics.
 
 <a id="course-section-36"></a>
 

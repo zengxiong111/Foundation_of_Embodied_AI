@@ -445,8 +445,8 @@
     },
     {
       "id": "data-imitation",
-      "title_en": "Imitation Learning",
-      "title_zh": "模仿学习",
+      "title_en": "Imitation Learning and VLA",
+      "title_zh": "模仿学习和VLA",
       "reviewed_at": "2026-10-30",
       "review_scope_en": "Updated user-supplied bilingual notes integrated; shared academic PDF covers, fonts and retained mathematical content checked. Teaching comparisons are not independent training, benchmark or hardware validation.",
       "review_scope_zh": "整合用户提供的新版中英文讲义，核对统一学术 PDF 首页、字体及保留数学内容；教学比较不代表独立完成的训练、基准测试或真机验证。",
