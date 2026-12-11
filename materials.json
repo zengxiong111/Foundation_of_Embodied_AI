@@ -686,28 +686,136 @@
       }
     },
     {
-      "id": "embodied-ai-agents",
-      "title_en": "Embodied AI Agents",
-      "title_zh": "具身智能 Agent",
-      "reviewed_at": "2026-12-10",
-      "review_scope_en": "Bilingual fifth edition integrated. The two-page PDF contents and Markdown navigation link to all 46 chapters and three reference groups.",
-      "review_scope_zh": "整合中英文第五版讲义。两页 PDF 目录与 Markdown 目录可跳转至全部 46 章和 3 组参考资料。",
-      "versions_en": "General agent engineering and training, embodied agent architecture, robot-use post-training, inference, and deployment.",
-      "versions_zh": "通用 Agent 工程与训练、具身 Agent 架构、机器人使用后训练、推理与部署。",
+      "id": "embodied-ai-agents-part-01",
+      "title_en": "General Agent Engineering",
+      "title_zh": "通用 Agent：原理与实现",
+      "reviewed_at": "2026-12-11",
+      "review_scope_en": "Bilingual modular revision integrated. Cover, chapter contents, and source links checked.",
+      "review_scope_zh": "整合中英文拆分修订版，核对封面、逐章目录及资料链接。",
+      "versions_en": "Start with LLMs, tool calling, and CodeAct. Build a minimal agent harness and study runtimes, context, and evaluation.",
+      "versions_zh": "从 LLM、工具调用和 CodeAct 出发，实现最小 Agent Harness，学习运行时、上下文管理与评估。",
       "source_refs": [],
       "documents": {
         "zh": {
-          "md": "md/Embodied_AI_Agents_ZH.md",
-          "pdf": "pdf/Embodied_AI_Agents_ZH.pdf",
-          "site_md": "files/Embodied_AI_Agents_ZH.md",
-          "site_pdf": "files/Embodied_AI_Agents_ZH.pdf",
+          "md": "md/Embodied_AI_Agents_Part_01_ZH.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_01_ZH.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_01_ZH.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_01_ZH.pdf",
           "content_license": "CC-BY-NC-SA-4.0"
         },
         "en": {
-          "md": "md/Embodied_AI_Agents_EN.md",
-          "pdf": "pdf/Embodied_AI_Agents_EN.pdf",
-          "site_md": "files/Embodied_AI_Agents_EN.md",
-          "site_pdf": "files/Embodied_AI_Agents_EN.pdf",
+          "md": "md/Embodied_AI_Agents_Part_01_EN.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_01_EN.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_01_EN.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_01_EN.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        }
+      }
+    },
+    {
+      "id": "embodied-ai-agents-part-02",
+      "title_en": "General Agent Training",
+      "title_zh": "通用 Agent：训练原理与系统",
+      "reviewed_at": "2026-12-11",
+      "review_scope_en": "Bilingual modular revision integrated. Cover, chapter contents, and source links checked.",
+      "review_scope_zh": "整合中英文拆分修订版，核对封面、逐章目录及资料链接。",
+      "versions_en": "Learn supervised fine-tuning, LoRA, distillation, and RL from agent trajectories. Study multi-turn decisions, GRPO, and parallel rollout.",
+      "versions_zh": "以轨迹数据学习监督微调、LoRA、蒸馏和强化学习，理解多轮决策、GRPO 与并行 Rollout。",
+      "source_refs": [],
+      "documents": {
+        "zh": {
+          "md": "md/Embodied_AI_Agents_Part_02_ZH.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_02_ZH.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_02_ZH.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_02_ZH.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        },
+        "en": {
+          "md": "md/Embodied_AI_Agents_Part_02_EN.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_02_EN.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_02_EN.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_02_EN.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        }
+      }
+    },
+    {
+      "id": "embodied-ai-agents-part-03",
+      "title_en": "Embodied Agent Engineering",
+      "title_zh": "具身 Agent：统一机器人架构",
+      "reviewed_at": "2026-12-11",
+      "review_scope_en": "Bilingual modular revision integrated. Cover, chapter contents, and source links checked.",
+      "review_scope_zh": "整合中英文拆分修订版，核对封面、逐章目录及资料链接。",
+      "versions_en": "Connect perception, spatial grounding, planning, robot APIs, and execution feedback in one harness. Study embodiment adapters and task evaluation.",
+      "versions_zh": "将感知、空间定位、规划、机器人 API 与执行反馈接入统一 Harness，学习跨本体适配和任务评估。",
+      "source_refs": [],
+      "documents": {
+        "zh": {
+          "md": "md/Embodied_AI_Agents_Part_03_ZH.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_03_ZH.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_03_ZH.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_03_ZH.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        },
+        "en": {
+          "md": "md/Embodied_AI_Agents_Part_03_EN.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_03_EN.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_03_EN.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_03_EN.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        }
+      }
+    },
+    {
+      "id": "embodied-ai-agents-part-04",
+      "title_en": "Embodied Agent Post-training",
+      "title_zh": "具身 Agent：后训练",
+      "reviewed_at": "2026-12-11",
+      "review_scope_en": "Bilingual modular revision integrated. Cover, chapter contents, and source links checked.",
+      "review_scope_zh": "整合中英文拆分修订版，核对封面、逐章目录及资料链接。",
+      "versions_en": "Connect expert trajectory collection, robot-use SFT, VQA co-training, online RL, and distributed rollout.",
+      "versions_zh": "串联专家轨迹采集、Robot-use SFT、VQA 联合训练、在线强化学习和分布式 Rollout。",
+      "source_refs": [],
+      "documents": {
+        "zh": {
+          "md": "md/Embodied_AI_Agents_Part_04_ZH.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_04_ZH.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_04_ZH.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_04_ZH.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        },
+        "en": {
+          "md": "md/Embodied_AI_Agents_Part_04_EN.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_04_EN.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_04_EN.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_04_EN.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        }
+      }
+    },
+    {
+      "id": "embodied-ai-agents-part-05",
+      "title_en": "Inference and Deployment",
+      "title_zh": "推理与部署",
+      "reviewed_at": "2026-12-11",
+      "review_scope_en": "Bilingual modular revision integrated. Cover, chapter contents, and source links checked.",
+      "review_scope_zh": "整合中英文拆分修订版，核对封面、逐章目录及资料链接。",
+      "versions_en": "Analyze inference latency, KV caching, and speculative decoding. Connect local VLM serving to Real2Sim, Sim2Real, and hardware validation.",
+      "versions_zh": "分析推理延迟，学习 KV Cache 与推测解码，将本地 VLM 推理连接到 Real2Sim、Sim2Real 与真机验证。",
+      "source_refs": [],
+      "documents": {
+        "zh": {
+          "md": "md/Embodied_AI_Agents_Part_05_ZH.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_05_ZH.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_05_ZH.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_05_ZH.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        },
+        "en": {
+          "md": "md/Embodied_AI_Agents_Part_05_EN.md",
+          "pdf": "pdf/Embodied_AI_Agents_Part_05_EN.pdf",
+          "site_md": "files/Embodied_AI_Agents_Part_05_EN.md",
+          "site_pdf": "files/Embodied_AI_Agents_Part_05_EN.pdf",
           "content_license": "CC-BY-NC-SA-4.0"
         }
       }
@@ -748,5 +856,34 @@
     "scope_en": "The default license applies only to new original contributions first published after the boundary commit and licensed by authorized rights holders. Previously published content keeps its prior licenses even in later versions; third-party licenses and statutory exceptions remain unaffected.",
     "scope_zh": "默认许可仅适用于分界提交之后首次发布、且经有权许可者授权的新增原创内容。此前已发布内容即使沿用到后续版本仍保留原许可；第三方许可及法定例外不受影响。",
     "commercial_permissions_contact": "zengx3@sustech.edu.cn"
-  }
+  },
+  "supplementary": [
+    {
+      "id": "embodied-ai-agents",
+      "title_en": "Embodied AI Agents",
+      "title_zh": "具身智能 Agent",
+      "reviewed_at": "2026-12-10",
+      "review_scope_en": "Bilingual fifth edition integrated. The two-page PDF contents and Markdown navigation link to all 46 chapters and three reference groups.",
+      "review_scope_zh": "整合中英文第五版讲义。两页 PDF 目录与 Markdown 目录可跳转至全部 46 章和 3 组参考资料。",
+      "versions_en": "General agent engineering and training, embodied agent architecture, robot-use post-training, inference, and deployment.",
+      "versions_zh": "通用 Agent 工程与训练、具身 Agent 架构、机器人使用后训练、推理与部署。",
+      "source_refs": [],
+      "documents": {
+        "zh": {
+          "md": "md/Embodied_AI_Agents_ZH.md",
+          "pdf": "pdf/Embodied_AI_Agents_ZH.pdf",
+          "site_md": "files/Embodied_AI_Agents_ZH.md",
+          "site_pdf": "files/Embodied_AI_Agents_ZH.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        },
+        "en": {
+          "md": "md/Embodied_AI_Agents_EN.md",
+          "pdf": "pdf/Embodied_AI_Agents_EN.pdf",
+          "site_md": "files/Embodied_AI_Agents_EN.md",
+          "site_pdf": "files/Embodied_AI_Agents_EN.pdf",
+          "content_license": "CC-BY-NC-SA-4.0"
+        }
+      }
+    }
+  ]
 }

@@ -2,9 +2,9 @@
 
 **简体中文** | [English](COURSE_MAP_EN.md) | [PDF](COURSE_MAP_ZH.pdf)
 
-课程分为**理论与算法（12 个主题）**、**工程与系统（7 个主题）**和**具身智能体（1 个主题）**。前两部分可并行学习，第三部分将通用 Agent 原理连接到机器人任务执行、后训练与部署。
+课程分为**理论与算法（12 个主题）**、**工程与系统（7 个主题）**和**具身智能体（5 个主题）**。前两部分可并行学习，第三部分将通用 Agent 原理连接到机器人任务执行、后训练与部署。
 
-课程编号 1–20 按当前显示顺序排列，与 [README](https://github.com/zengxiong111/Foundation_of_Embodied_AI/blob/main/README.zh-CN.md) 一致。
+课程编号 1–24 按当前显示顺序排列，与 [README](https://github.com/zengxiong111/Foundation_of_Embodied_AI/blob/main/README.zh-CN.md) 一致。
 
 ## 目录
 
@@ -14,7 +14,7 @@
 - [教程内容简介](#map-section-04)
   - [理论与算法（1–12）](#theory-algorithms)
   - [工程与系统（13–19）](#engineering-systems)
-  - [具身智能体（20）](#embodied-agents)
+  - [具身智能体（20–24）](#embodied-agents)
 
 <a id="map-section-01"></a>
 
@@ -22,9 +22,9 @@
 
 - **Part I：理论与算法（1–12）**：基础原理、机器人学习算法、具身基础模型及 VLA和WAM的后训练。
 - **Part II：工程与系统（13–19）**：开发工具、标定、仿真训练、实时推理、通信与系统集成。
-- **Part III：具身智能体（20）**：通用 Agent 架构、机器人任务执行、后训练、评估与真机部署。
+- **Part III：具身智能体（20–24）**：通用 Agent 架构、机器人任务执行、后训练、评估与真机部署。
 
-课程共 20 个主题、40 份 Markdown 和 40 份 PDF。
+课程共 24 个主题、48 份 Markdown 和 48 份 PDF。
 
 <a id="map-section-02"></a>
 
@@ -78,7 +78,7 @@ Git **13** / ROS 2 **14**（按需）→ 相机标定 **15** → 动力学 **3**
 
 ### 路线 C：具身智能全栈
 
-交叉采用 A/B 路线，以“机器人感知/控制 → 仿真与训练 → 模仿学习、强化学习和基础模型 → VLA和WAM的后训练 → 实时部署与反馈”连接两部分，围绕感知—策略—控制—机器人闭环组织学习，再通过具身智能 Agent **20** 学习任务编排、执行反馈和系统评估。
+交叉采用 A/B 路线，以“机器人感知/控制 → 仿真与训练 → 模仿学习、强化学习和基础模型 → VLA和WAM的后训练 → 实时部署与反馈”连接两部分，围绕感知—策略—控制—机器人闭环组织学习，再通过具身智能体课程 **20–24** 学习任务编排、执行反馈和系统评估。
 
 ### 理论与工程的交叉关系
 
@@ -185,6 +185,26 @@ Git **13** / ROS 2 **14**（按需）→ 相机标定 **15** → 动力学 **3**
 
 ### Part III：具身智能体
 
-#### 20. 具身智能 Agent
+建议按 20–24 的顺序阅读。五份讲义沿用合订版的第 1–46 章编号。
 
-[具身智能 Agent](../md/Embodied_AI_Agents_ZH.md)：从模型、工具与 Harness 构成的通用 Agent 入手，学习轨迹数据和多轮训练，再将感知、规划、机器人 API 与执行反馈接入统一架构。讲义覆盖机器人使用的监督微调和在线强化学习、仿真评估、推理加速与真机部署。
+#### 20. 通用 Agent：原理与实现
+
+[通用 Agent：原理与实现](../md/Embodied_AI_Agents_Part_01_ZH.md)（第 1–11 章）。从 LLM、工具调用和 CodeAct 出发，实现最小 Agent Harness，学习运行时、上下文管理与评估。
+
+#### 21. 通用 Agent：训练原理与系统
+
+[通用 Agent：训练原理与系统](../md/Embodied_AI_Agents_Part_02_ZH.md)（第 12–20 章）。以轨迹数据学习监督微调、LoRA、蒸馏和强化学习，理解多轮决策、GRPO 与并行 Rollout。
+
+#### 22. 具身 Agent：统一机器人架构
+
+[具身 Agent：统一机器人架构](../md/Embodied_AI_Agents_Part_03_ZH.md)（第 21–31 章）。将感知、空间定位、规划、机器人 API 与执行反馈接入统一 Harness，学习跨本体适配和任务评估。
+
+#### 23. 具身 Agent：后训练
+
+[具身 Agent：后训练](../md/Embodied_AI_Agents_Part_04_ZH.md)（第 32–41 章）。串联专家轨迹采集、Robot-use SFT、VQA 联合训练、在线强化学习和分布式 Rollout。
+
+#### 24. 推理与部署
+
+[推理与部署](../md/Embodied_AI_Agents_Part_05_ZH.md)（第 42–46 章）。分析推理延迟，学习 KV Cache 与推测解码，将本地 VLM 推理连接到 Real2Sim、Sim2Real 与真机验证。
+
+[第五版合订版 PDF](https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.pdf)

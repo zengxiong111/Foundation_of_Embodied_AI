@@ -4,7 +4,7 @@
 
 Chinese and English learning materials for a future Foundation of Embodied AI course, based on our project experience and generated with the assistance of ChatGPT.
 
-The course has **20 topics** across **Part I: Theory & Algorithms**, **Part II: Engineering & Systems**, and **Part III: Embodied Agents**. Parts I and II can be studied in parallel and cover robot learning and foundation models, simulation training, and system integration. Part III builds on general agent architectures to cover robot task execution, post-training, and deployment.
+The course has **24 topics** across **Part I: Theory & Algorithms**, **Part II: Engineering & Systems**, and **Part III: Embodied Agents**. Parts I and II can be studied in parallel and cover robot learning and foundation models, simulation training, and system integration. Part III builds on general agent architectures to cover robot task execution, post-training, and deployment.
 
 **Reading paths:** theory research / robotics engineering / full-stack embodied AI. See the [course map](syllabus/COURSE_MAP_EN.md) · <a href="https://zengxiong111.github.io/zengxiong.github.io/files/COURSE_MAP_EN.pdf" target="_blank">PDF</a>.
 
@@ -12,7 +12,7 @@ The course has **20 topics** across **Part I: Theory & Algorithms**, **Part II: 
 
 ## Course materials
 
-20 topics, 40 Markdown files and 40 PDFs. Use the links to read or download. Courses are numbered 1–20 in the order shown below.
+24 topics, 48 Markdown files and 48 PDFs. Use the links to read or download. Courses are numbered 1–24 in the order shown below.
 
 ### Part I: Theory & Algorithms (12 topics)
 
@@ -43,11 +43,17 @@ The course has **20 topics** across **Part I: Theory & Algorithms**, **Part II: 
 | 18 | Efficient Training & Inference | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Efficient_Training_Real_Time_Inference_EN.pdf" target="_blank">PDF</a> |
 | 19 | Communication & Real-Time Systems | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Robot_Communication_Real_Time_Systems_EN.pdf" target="_blank">PDF</a> |
 
-### Part III: Embodied Agents (1 topic)
+### Part III: Embodied Agents (5 topics)
 
 | No. | Topic | Chinese Markdown | English Markdown | Chinese PDF | English PDF |
 |---|---|---|---|---|---|
-| 20 | Embodied AI Agents | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.pdf" target="_blank">PDF</a> |
+| 20 | General Agent Engineering | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_01_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_01_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_01_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_01_EN.pdf" target="_blank">PDF</a> |
+| 21 | General Agent Training | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_02_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_02_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_02_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_02_EN.pdf" target="_blank">PDF</a> |
+| 22 | Embodied Agent Engineering | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_03_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_03_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_03_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_03_EN.pdf" target="_blank">PDF</a> |
+| 23 | Embodied Agent Post-training | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_04_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_04_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_04_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_04_EN.pdf" target="_blank">PDF</a> |
+| 24 | Inference and Deployment | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_05_ZH.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_05_EN.md" target="_blank">MD</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_05_ZH.pdf" target="_blank">PDF</a> | <a href="https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_Part_05_EN.pdf" target="_blank">PDF</a> |
+
+Fifth-edition compilation · [中文 Markdown](https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.md) · [English Markdown](https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.md) · [中文 PDF](https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_ZH.pdf) · [English PDF](https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.pdf)
 
 ## How to learn
 

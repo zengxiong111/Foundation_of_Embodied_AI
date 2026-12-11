@@ -2,9 +2,9 @@
 
 [简体中文](COURSE_MAP_ZH.md) | **English** | [PDF](COURSE_MAP_EN.pdf)
 
-The course has three parts: **Theory & Algorithms (12 topics)**, **Engineering & Systems (7 topics)**, and **Embodied Agents (1 topic)**. The first two parts can be studied in parallel. The third connects general agent principles to robot task execution, post-training, and deployment.
+The course has three parts: **Theory & Algorithms (12 topics)**, **Engineering & Systems (7 topics)**, and **Embodied Agents (5 topics)**. The first two parts can be studied in parallel. The third connects general agent principles to robot task execution, post-training, and deployment.
 
-Courses are numbered 1–20 in the current display order, matching the [README](https://github.com/zengxiong111/Foundation_of_Embodied_AI/blob/main/README.md).
+Courses are numbered 1–24 in the current display order, matching the [README](https://github.com/zengxiong111/Foundation_of_Embodied_AI/blob/main/README.md).
 
 ## Contents
 
@@ -14,7 +14,7 @@ Courses are numbered 1–20 in the current display order, matching the [README](
 - [Tutorial overview](#map-section-04)
   - [Theory & Algorithms (1–12)](#theory-algorithms)
   - [Engineering & Systems (13–19)](#engineering-systems)
-  - [Embodied Agents (20)](#embodied-agents)
+  - [Embodied Agents (20–24)](#embodied-agents)
 
 <a id="map-section-01"></a>
 
@@ -22,9 +22,9 @@ Courses are numbered 1–20 in the current display order, matching the [README](
 
 - **Part I: Theory & Algorithms (1–12):** foundations, robot learning algorithms, embodied foundation models and post-training for VLA and WAM.
 - **Part II: Engineering & Systems (13–19):** tools, calibration, simulation training, real-time inference, communication and integration.
-- **Part III: Embodied Agents (20):** general agent architectures, robot task execution, post-training, evaluation, and real-robot deployment.
+- **Part III: Embodied Agents (20–24):** general agent architectures, robot task execution, post-training, evaluation, and real-robot deployment.
 
-The collection contains 20 topics, 40 Markdown files, and 40 PDFs.
+The collection contains 24 topics, 48 Markdown files, and 48 PDFs.
 
 <a id="map-section-02"></a>
 
@@ -78,7 +78,7 @@ Focus on training environments, action semantics, actuator parameters, real-time
 
 ### Path C: Full-Stack Embodied AI
 
-Combine paths A/B through robot perception/control → simulation and training → imitation learning, RL and foundation models → post-training for VLA and WAM → real-time deployment and feedback. Then study Embodied AI Agents **20** to connect the perception–policy–control–robot loop to task orchestration, execution feedback, and system evaluation.
+Combine paths A/B through robot perception/control → simulation and training → imitation learning, RL and foundation models → post-training for VLA and WAM → real-time deployment and feedback. Then study Embodied Agents topics **20–24** to connect the perception–policy–control–robot loop to task orchestration, execution feedback, and system evaluation.
 
 ### Theory–engineering connections
 
@@ -185,6 +185,26 @@ These are knowledge connections, not claims that an engineering course implement
 
 ### Part III: Embodied Agents
 
-#### 20. Embodied AI Agents
+Read topics 20–24 in order. The five notes share the compilation’s chapter numbering from 1 to 46.
 
-[Embodied AI Agents](../md/Embodied_AI_Agents_EN.md) — Start with models, tools, and harnesses, then study trajectories and multi-turn training. Bring perception, planning, robot APIs, and execution feedback together in an embodied agent. The tutorial covers robot-use SFT and online RL, simulation evaluation, inference acceleration, and real-robot deployment.
+#### 20. General Agent Engineering
+
+[General Agent Engineering](../md/Embodied_AI_Agents_Part_01_EN.md) (Chapters 1–11). Start with LLMs, tool calling, and CodeAct. Build a minimal agent harness and study runtimes, context, and evaluation.
+
+#### 21. General Agent Training
+
+[General Agent Training](../md/Embodied_AI_Agents_Part_02_EN.md) (Chapters 12–20). Learn supervised fine-tuning, LoRA, distillation, and RL from agent trajectories. Study multi-turn decisions, GRPO, and parallel rollout.
+
+#### 22. Embodied Agent Engineering
+
+[Embodied Agent Engineering](../md/Embodied_AI_Agents_Part_03_EN.md) (Chapters 21–31). Connect perception, spatial grounding, planning, robot APIs, and execution feedback in one harness. Study embodiment adapters and task evaluation.
+
+#### 23. Embodied Agent Post-training
+
+[Embodied Agent Post-training](../md/Embodied_AI_Agents_Part_04_EN.md) (Chapters 32–41). Connect expert trajectory collection, robot-use SFT, VQA co-training, online RL, and distributed rollout.
+
+#### 24. Inference and Deployment
+
+[Inference and Deployment](../md/Embodied_AI_Agents_Part_05_EN.md) (Chapters 42–46). Analyze inference latency, KV caching, and speculative decoding. Connect local VLM serving to Real2Sim, Sim2Real, and hardware validation.
+
+[Fifth-edition compilation PDF](https://zengxiong111.github.io/zengxiong.github.io/files/Embodied_AI_Agents_EN.pdf)
